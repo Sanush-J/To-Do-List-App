@@ -1,2 +1,22 @@
-# To-Do-List-App
-A simple and user-friendly To-Do List application built using HTML, CSS, and JavaScript. It allows users to add tasks, mark tasks as completed, view their tasks, and delete tasks easily.
+
+# To-Do List App
+
+## Project Description
+A simple To-Do List application that helps
+users organize their daily tasks.
+
+## Features
+- Add new tasks
+- View tasks
+- Mark tasks as completed
+- Delete tasks
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+## How to Run
+1. Download or clone this repository.
+2. Open index.html in a browser.
+3. Add, complete and delete tasks.
